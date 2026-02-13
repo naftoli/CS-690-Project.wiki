@@ -59,4 +59,4 @@ Create a console based Recipe Saver Application to manage all Recipes in one con
   - FR2: [Delete Recipe by using Find Recipe feature](https://github.com/naftoli/CS-690-Project/issues/14)
   - FR3: [Edit Recipe by using Find Recipe feature and then choosing to edit the name or ingredients or instructions](https://github.com/naftoli/CS-690-Project/issues/15)
   - FR4: [All changes need to be saved](https://github.com/naftoli/CS-690-Project/issues/16)
-  - NFR1: [process should
+  - NFR1: [process should be smooth and intuitive](https://github.com/naftoli/CS-690-Project/issues/17)
