@@ -8,7 +8,7 @@ A Day in the Life of Sarah
 
 Sarah sits at the kitchen table, sipping her coffee and staring at the ingredients in her fridge.There’s a chicken breast, some spinach, and a half-empty jar of pesto. “What can I make with this?” she wonders.
 
-She remembers seeing a recipe online last week that used similar ingredients, but shedidn’tsave it. Flipping through herphone’sbrowser history feels like a chore, so she gives up and decides to make a sandwich instead.
+She remembers seeing a recipe online last week that used similar ingredients, but she didn’t save it. Flipping through her phone’s browser history feels like a chore, so she gives up and decides to make a sandwich instead.
 
 ### Late Morning
 
@@ -16,7 +16,7 @@ At work, Sarah chats with her coworker, Amanda, who mentions a great lasagna rec
 
 ### Lunch
 
-Over lunch, Sarah thinks about how many recipesshe’ssaved in random places—screenshots, bookmarked websites, scraps of paper. “I need to organize these somehow,” she mutters to herself.
+Over lunch, Sarah thinks about how many recipes she’s saved in random places—screenshots, bookmarked websites, scraps of paper. “I need to organize these somehow,” she mutters to herself.
 
 She writes “Organize recipes” on a sticky note, but itends upburied under a pile of other notes by the end of the day.
 
@@ -30,7 +30,7 @@ Back home, she realizes she already had pasta and tomatoes in the pantry. “Why
 
 Sarah tries to find a recipe for dinner but quickly gets frustrated by the clutter on her phone and in her kitchen. There are loose papers with half-written recipes, random screenshots, and a few cookbooks she barely uses.
 
-She ends up making spaghetti—again—and promises herself she’llfigure out a better system for her recipes. But the day ends with the same disorganized stack of notes.
+She ends up making spaghetti—again—and promises herself she’ll figure out a better system for her recipes. But the day ends with the same disorganized stack of notes.
 
 ## Business Requirement
 
