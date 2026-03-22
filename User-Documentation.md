@@ -13,6 +13,6 @@ Once you have logged in, you will see a main menu. The options are:
 Currently, for version 1.0.0, the only option which is fully functional is the first option. You can use the first option to add / edit / delete and list the ingredients that you have. The other options will become functional with the next release.
 
 ## Manage Ingredients
-You quickly and easily manage your ingredients by adding a name and quantity. You can edit any ingredient as well as delete any ingredient. Ingredients are stored in a file for your convenience.
+You can quickly and easily manage your ingredients. You can add one by adding a name and quantity. You can choose and edit any ingredient as well as delete any ingredient. You can view a list of all your ingredients. Ingredients are stored in a file for your convenience.
 
 For any question please email dev@recipemanagement.com
