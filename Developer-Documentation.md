@@ -73,4 +73,3 @@ The "Manage Recipes" and "Find Recipe" options are currently placeholders and di
 ## Requirements
 
 - .NET SDK 10.0 or later
-- No external NuGet packages required
