@@ -2,52 +2,67 @@
 
 ## Prerequisites
 
-You will need two tools installed before getting started:
+You will need the **.NET 10 SDK** installed to build and run the application.
 
-- **Git** — to download the project from GitHub
-- **.NET 10 SDK** — to build and run the application
+Download and install it from [dotnet.microsoft.com/download](https://dotnet.microsoft.com/en-us/download).
 
-### Install Git
-
-- **Windows:** Download and install from [git-scm.com](https://git-scm.com/download/win). Accept all default options during setup.
-- **macOS:** Open Terminal and run `git --version`. If Git is not installed, macOS will prompt you to install it automatically.
-
-### Install .NET 10 SDK
-
-Download and install the .NET 10 SDK from [dotnet.microsoft.com/download](https://dotnet.microsoft.com/en-us/download).
-
-Verify both tools are ready by opening a terminal and running:
+Verify it is ready by opening a terminal and running:
 
 ```bash
-git --version
 dotnet --version
 ```
 
-Both commands should print a version number without errors.
+This should print a version number without errors.
 
 ---
 
-## Step 1 — Clone the Repository
+## Step 1 — Download the Release
 
-Open a terminal (Command Prompt or PowerShell on Windows, Terminal on macOS) and run:
+Go to the releases page:
+**[https://github.com/naftoli/CS-690-Project/releases/tag/v1.0.0](https://github.com/naftoli/CS-690-Project/releases/tag/v1.0.0)**
+
+Under **Assets**, download the file for your operating system:
+
+- **Windows** — download `Source code (zip)`
+- **macOS** — download `Source code (tar.gz)`
+
+---
+
+## Step 2 — Extract the Files
+
+**Windows:**
+
+Right-click the downloaded `.zip` file and select **Extract All**, then choose a destination folder.
+
+**macOS:**
+
+Double-click the `.tar.gz` file in Finder and it will extract automatically. Or in Terminal:
 
 ```bash
-git clone https://github.com/naftoli/CS-690-Project.git
+tar -xzf CS-690-Project-1.0.0.tar.gz
 ```
-
-This will create a folder called `CS-690-Project` in your current directory.
 
 ---
 
-## Step 2 — Navigate to the Project Folder
+## Step 3 — Navigate to the Project Folder
+
+Open a terminal and navigate into the extracted folder:
+
+**Windows (Command Prompt or PowerShell):**
+
+```powershell
+cd CS-690-Project-1.0.0\MainProject
+```
+
+**macOS (Terminal):**
 
 ```bash
-cd CS-690-Project/MainProject
+cd CS-690-Project-1.0.0/MainProject
 ```
 
 ---
 
-## Step 3 — Run the Application
+## Step 4 — Run the Application
 
 ```bash
 dotnet run
@@ -61,14 +76,24 @@ dotnet run
 3. Exit
 Choose an option:
 ```
+
 ---
 
-## Updating to the Latest Version
+## First Time Setup
 
-To pull down the latest changes from GitHub:
+When you run the app for the first time, you will need to create an account:
 
-```bash
-git pull
-```
+1. Choose option `2` to **Register**
+2. Enter a username and password when prompted
+3. Go back to the main menu and choose option `1` to **Login**
 
-Run this from inside the `CS-690-Project` folder. Your data files (`users.txt`, `ingredients.txt`) will not be affected.
+---
+
+## Data Files
+
+The application saves your data to two text files inside the `MainProject` folder:
+
+- `users.txt` — stores registered user accounts
+- `ingredients.txt` — stores your ingredient inventory
+
+These files are created automatically the first time you register or add an ingredient. Do not delete them or your data will be lost.
