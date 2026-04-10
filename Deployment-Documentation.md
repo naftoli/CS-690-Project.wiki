@@ -79,6 +79,16 @@ Choose an option:
 
 ---
 
+## Step 5 — Run the Tests
+
+```bash
+dotnet test
+```
+
+.NET will automatically restore dependencies, build the project, and run the tests and show you the results.
+
+---
+
 ## First Time Setup
 
 When you run the app for the first time, you will need to create an account:
