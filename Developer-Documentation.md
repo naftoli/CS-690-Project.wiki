@@ -7,6 +7,7 @@ project/
 ├── Program.cs        # All application logic
 ├── users.txt         # Stores registered user credentials (auto-created)
 └── ingredients.txt   # Stores ingredient data (auto-created)
+└── recipes.txt       # Stores recipes data (auto-created)
 ```
 
 ## Architecture
@@ -44,6 +45,19 @@ name,quantity
 flour,500g
 eggs,12
 butter,200g
+```
+
+### `recipes.txt`
+
+Each line represents one recipe in the format:
+
+```
+name, comma separated list of ingredients, quantity
+```
+
+**Example:**
+```
+bbq ribs,ribs,5,bbq sauce,10,cover ribs with sauce and add to bbq for 20 min
 ```
 
 ---
