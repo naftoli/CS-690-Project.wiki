@@ -19,7 +19,7 @@ This should print a version number without errors.
 ## Step 1 — Download the Release
 
 Go to the releases page:
-**[https://github.com/naftoli/CS-690-Project/releases/tag/v1.0.0](https://github.com/naftoli/CS-690-Project/releases/tag/v1.0.0)**
+**[https://github.com/naftoli/CS-690-Project/releases/tag/v2.0.0](https://github.com/naftoli/CS-690-Project/releases/tag/v2.0.0)**
 
 Under **Assets**, download the file for your operating system:
 
@@ -39,7 +39,7 @@ Right-click the downloaded `.zip` file and select **Extract All**, then choose a
 Double-click the `.tar.gz` file in Finder and it will extract automatically. Or in Terminal:
 
 ```bash
-tar -xzf CS-690-Project-1.0.0.tar.gz
+tar -xzf CS-690-Project-2.0.0.tar.gz
 ```
 
 ---
@@ -51,13 +51,13 @@ Open a terminal and navigate into the extracted folder:
 **Windows (Command Prompt or PowerShell):**
 
 ```powershell
-cd CS-690-Project-1.0.0\MainProject
+cd CS-690-Project-2.0.0\MainProject
 ```
 
 **macOS (Terminal):**
 
 ```bash
-cd CS-690-Project-1.0.0/MainProject
+cd CS-690-Project-2.0.0/MainProject
 ```
 
 ---
@@ -95,5 +95,6 @@ The application saves your data to two text files inside the `MainProject` folde
 
 - `users.txt` — stores registered user accounts
 - `ingredients.txt` — stores your ingredient inventory
+- `recipes.txt` - stores your recipes
 
-These files are created automatically the first time you register or add an ingredient. Do not delete them or your data will be lost.
+These files are created automatically the first time you register, add an ingredient, or add a recipe. Do not delete them or your data will be lost.
