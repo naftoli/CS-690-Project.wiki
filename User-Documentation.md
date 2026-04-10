@@ -10,9 +10,12 @@ Once you have logged in, you will see a main menu. The options are:
 3. Find Recipe 
 4. Logout
 
-Currently, for version 1.0.0, the only option which is fully functional is the first option. You can use the first option to add / edit / delete and list the ingredients that you have. The other options will become functional with the next release.
+Currently, for version 2.0.0, all of the options work except for option #3. You can use the first option to add / edit / delete and list the ingredients that you have. You can do the same for recipes using option #2.
 
 ## Manage Ingredients
 You can quickly and easily manage your ingredients. You can add one by adding a name and quantity. You can choose and edit any ingredient as well as delete any ingredient. You can view a list of all your ingredients. Ingredients are stored in a file for your convenience.
+
+## Manage Recipes
+You can quickly and easily manage you recipes. You can add a recipe by adding a name, list of ingredients, and instructions. You can list all current recipes. You can edit or delete any recipe you want. The recipes are stored in a file for your convenience.
 
 For any question please email dev@recipemanagement.com
