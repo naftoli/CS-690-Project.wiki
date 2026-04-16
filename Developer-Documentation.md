@@ -78,9 +78,22 @@ Accessible from the main menu. Supports the following operations:
 - **Delete** — Lists all ingredients by number, removes the selected line.
 - **List** — Prints all ingredients to the console.
 
-### Recipes *(stub)*
+### Recipes Management
 
-The "Manage Recipes" and "Find Recipe" options are currently placeholders and display a "coming soon" message.
+Accessible from the main menu. Supports the following operations:
+
+- **Add** — Prompts for name, list of ingredients, and instructions. Appends to `recipes.txt`.
+- **Edit** — Lists all recipes by number, prompts for selection, overwrites that recipe with new values.
+- **Delete** — Lists all recipes by number, removes the selected recipe.
+- **List** — Prints all recipes to the console.
+
+### Find Recipe
+
+Finds a recipe based on the name or a search term.
+
+### Find Missing Ingredients for Recipe
+
+Asks user to choose a recipe from the list and then checks the current ingredients to see what's missing. Prints the missing ingredients to screen.
 
 ---
 
