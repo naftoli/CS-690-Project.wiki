@@ -19,7 +19,7 @@ This should print a version number without errors.
 ## Step 1 — Download the Release
 
 Go to the releases page:
-**[https://github.com/naftoli/CS-690-Project/releases/tag/V3.0.0]**
+**[https://github.com/naftoli/CS-690-Project/releases/tag/V3.0.0](https://github.com/naftoli/CS-690-Project/releases/tag/V3.0.0)**
 
 Under **Assets**, download the file for your operating system:
 
