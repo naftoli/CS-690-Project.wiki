@@ -39,7 +39,7 @@ Right-click the downloaded `.zip` file and select **Extract All**, then choose a
 Double-click the `.tar.gz` file in Finder and it will extract automatically. Or in Terminal:
 
 ```bash
-tar -xzf CS-690-Project-2.0.0.tar.gz
+tar -xzf CS-690-Project-3.0.0.tar.gz
 ```
 
 ---
@@ -51,13 +51,13 @@ Open a terminal and navigate into the extracted folder:
 **Windows (Command Prompt or PowerShell):**
 
 ```powershell
-cd CS-690-Project-2.0.0\MainProject
+cd CS-690-Project-3.0.0\MainProject
 ```
 
 **macOS (Terminal):**
 
 ```bash
-cd CS-690-Project-2.0.0/MainProject
+cd CS-690-Project-3.0.0/MainProject
 ```
 
 ---
