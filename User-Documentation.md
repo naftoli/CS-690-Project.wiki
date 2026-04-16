@@ -18,4 +18,11 @@ You can quickly and easily manage your ingredients. You can add one by adding a 
 ## Manage Recipes
 You can quickly and easily manage you recipes. You can add a recipe by adding a name, list of ingredients, and instructions. You can list all current recipes. You can edit or delete any recipe you want. The recipes are stored in a file for your convenience.
 
+## Find Recipe
+You can find any recipe by entering it's name or by entering any term that you want and the system will check if that term exists anywhere in that recipe.
+
+## Find Missing Ingredients
+Allows a user to find a recipe by choosing from a list of recipes and then checking against the ingredients file to see if anything is missing. If it finds missing ingredients it prints it to screen.
+
+## Support
 For any question please email dev@recipemanagement.com
